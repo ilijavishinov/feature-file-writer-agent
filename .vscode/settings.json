@@ -1,0 +1,13 @@
+{
+  "chat.mcp.workspaceRootConfig.enabled": true,
+  "files.associations": {
+    "*.feature": "gherkin"
+  },
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    ".github": true
+  }
+}

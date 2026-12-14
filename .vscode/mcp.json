@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "tickets": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--quiet", "${workspaceFolder}/mcp/tickets/server.py"],
+      "env": { "PYTHONDONTWRITEBYTECODE": "1" }
+    }
+  }
+}

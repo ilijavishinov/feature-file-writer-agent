@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "description": "Read policy applied by the preToolUse hook. Before start_run: 'before_scope'. After start_run: a read is in scope if it matches 'always_allowed' or 'domains.<declared domain>'; any other read matches 'out_of_scope.deny' (refused) or gets 'out_of_scope.default' (ask = human approval in VS Code).",
+  "before_scope": {
+    "deny": [
+      "mcp/tickets/data/**",
+      ".github/instructions/*.instructions.md",
+      "features/ui/**",
+      "features/api/**",
+      "features/db/**"
+    ]
+  },
+  "always_allowed": [
+    ".github/copilot-instructions.md",
+    ".github/wikimap.instructions.md",
+    ".github/agents/**",
+    ".github/skills/**",
+    "README.md",
+    "shop/README.md",
+    "features/README.md",
+    "features",
+    "shop"
+  ],
+  "domains": {
+    "ui": [
+      ".github/instructions/ui.instructions.md",
+      "shop/ui/**",
+      "features/ui/**"
+    ],
+    "api": [
+      ".github/instructions/api.instructions.md",
+      "shop/api/**",
+      "features/api/**"
+    ],
+    "db": [
+      ".github/instructions/db.instructions.md",
+      "shop/db/**",
+      "features/db/**"
+    ]
+  },
+  "out_of_scope": {
+    "default": "ask",
+    "deny": [
+      "mcp/tickets/data/**",
+      ".github/instructions/*.instructions.md",
+      "features/ui/**",
+      "features/api/**",
+      "features/db/**"
+    ]
+  }
+}

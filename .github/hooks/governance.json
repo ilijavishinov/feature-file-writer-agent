@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py sessionStart",
+        "powershell": "python .github/hooks/hook.py sessionStart",
+        "timeoutSec": 30
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py userPromptSubmitted",
+        "powershell": "python .github/hooks/hook.py userPromptSubmitted",
+        "timeoutSec": 15
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py preToolUse",
+        "powershell": "python .github/hooks/hook.py preToolUse",
+        "timeoutSec": 15
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py postToolUse",
+        "powershell": "python .github/hooks/hook.py postToolUse",
+        "timeoutSec": 15
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py agentStop",
+        "powershell": "python .github/hooks/hook.py agentStop",
+        "timeoutSec": 30
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py sessionEnd",
+        "powershell": "python .github/hooks/hook.py sessionEnd",
+        "timeoutSec": 30
+      }
+    ],
+    "subagentStart": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py subagentStart",
+        "powershell": "python .github/hooks/hook.py subagentStart",
+        "timeoutSec": 15
+      }
+    ],
+    "subagentStop": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/hook.py subagentStop",
+        "powershell": "python .github/hooks/hook.py subagentStop",
+        "timeoutSec": 15
+      }
+    ]
+  }
+}
