@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from common import root, sha256_file
 
-PACK_VERSION = "1.0.0"
+PACK_VERSION = "1.1.0"
 LOCK = ".github/governance.lock"
 GOVERNED_DIRS = (".github",)
 GOVERNED_FILES = (".mcp.json", ".vscode/mcp.json", "mcp/tickets/server.py")

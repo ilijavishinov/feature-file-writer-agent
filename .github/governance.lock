@@ -1,4 +1,4 @@
-# governance-pack 1.0.0
+# governance-pack 1.1.0
 # sha256  path
 7ad6d2d5658da9dd4830bfcec44c8c31dd8b440a343fcfe71869f64040027c51  .github/agents/ticket-to-feature.agent.md
 596457dbb28c368d4c9ebd3f673b4dd1d81d5c7357de6743fe77c59dcf6f4df1  .github/copilot-instructions.md
@@ -7,7 +7,7 @@ d50918406205ee9d5f05ae1d1780948edf73fc245189840f35a29bf8ea006416  .github/hooks/
 7ddd3c8bb3d83d92df050f0089486550d00bdeec2e797d5571a21971ecebfd7e  .github/hooks/governance.json
 65fb7e2260d715483c1182fda1efa76bc7ecd6313cf7c1ea69bbda7de71cc0ae  .github/hooks/hook.py
 8e9ebd5b68f94c763687b7219e3185bca0f11c54685da623f9df86629ec81b1a  .github/hooks/lint.py
-9426361a72927e9eb10f941dc6ce63420d5aaf3b1dcdb559c8366509b7c26ac2  .github/hooks/lock.py
+92005e150be68097829360a14024a9d2835293f64940ae11fe946b7416b9789c  .github/hooks/lock.py
 4c4ec673e4ef90fb0d42d986c5e41ff54efebdec7497d8683e3237faf5743d59  .github/hooks/policy.py
 6df3417041ac8dcf231d02a0d0eb4f259b49767c314282d14f010655c7a96669  .github/hooks/tests/test_governance.py
 f97953912524fcfd2951efa610073d75adb16dfaceb1f6d1fd7e5c264da324b5  .github/instructions/api.instructions.md
